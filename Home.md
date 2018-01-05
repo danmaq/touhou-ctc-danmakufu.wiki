@@ -1,8 +1,6 @@
 Welcome to the Touhou CtC wiki!
 
-# Notes by danmaq
-
-_TODO: These notes are just something like a graffiti of a toilet, so I'll move somewhere else._
+# Trivia
 
 * I developed CtC on [TOSHIBA dynabook SS/LX190](http://dynabook.com/pc/catalog/ss_c/050119lu/) 2005 model. CtC was often said to be a too heavy load, but it will not laggy even with this spec laptop PC.
 * In Danmakufu the expression of fog varies depending on the GPU. [tAA](https://github.com/danmaq/touhou-taa-danmakufu) is Intel GMA or HD Graphics series, CtC is GeForce series video card are most suitable.
